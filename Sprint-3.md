@@ -9,7 +9,7 @@ Närvarande i grupp 4:
 - Tim Bieler Eriksson
 
 Gruppen har under sprint 2 :
-- Report har forkats om korrekt från Nibbes branch.
+- Repot har forkats om korrekt från Nibbes branch.
 - TheShopUnitTest som innehöll systemtester har bytt namn.
 - Det skapades en ny fil för enhetstester som heter ProductTest.
 - Det har skapats nya tester som mergats in.
