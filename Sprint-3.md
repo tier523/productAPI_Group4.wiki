@@ -20,6 +20,13 @@ Gruppen har under sprint 2 :
 
 
 Vad gruppen ska göra under sprint 3 :
+- Lägg till kommentarer som visar vem som har skrivit vilken kod.
+- Skriv enhetstester endast för ProductTest.
+- Fortsätt arbeta med tickets från backloggen.
+- Skapa nya enhetstester och funktionstester.
+- Formulera testerna enligt cucumber syntax.
+- Granska pull requests av någon annan än den som har skrivit koden innan de mergas.
+
 
 
 Vad scrum master ska göra under sprint 3 :
