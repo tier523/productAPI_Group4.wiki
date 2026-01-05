@@ -1,0 +1,19 @@
+Varje Team har cirka 30 min vardera att självgående redovisa genomfört arbete för utbildaren. Presentationen bör innehålla bildspel med översikt och teoretisk förklaring av arbetet (samt annat relevant innehåll) och teknisk demonstration av projektets olika delar.
+
+Det är viktigt att alla i teamet deltar i redovisningen och bidrar i lika omfattning. Ni behöver också vara förberedda att besvara frågor från utbildaren.
+
+Lämpligt innehåll för presentationen:
+
+- Introduktion, uppgiftens syfte, presentation av teammedlemmar
+
+- Beskrivning av det agila arbetet. Vilka metoder och arbetssätt har ni haft?
+
+- Redovisning av översiktsplanering och sprintplanering samt verktyg för det
+
+- Beskrivning av de olika testtyperna som använts
+
+- Genomgång av viktiga testfall och demonstration av dessa
+
+- Presentation och genomgång av det integrerade arbetsflödet (CI/CD)
+
+- Reflektioner (det agila arbetet, styrkor och svagheter med skapade tester, upptäckta brister i de testade applikationerna och rekommendationer för de applikationer som testats).
