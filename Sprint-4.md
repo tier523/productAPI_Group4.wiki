@@ -21,8 +21,8 @@ Under sprint 3:
 * Sprinten har dokumenterats och sammanfattats.
 
 Vad gruppen ska göra under sprint 4:
-* 
-* 
+* Förbereda sig för redovisning.
+
 
 Vad scrum master ska göra under sprint 4:
 * Dokumentera och sammanfatta sprint 4.
