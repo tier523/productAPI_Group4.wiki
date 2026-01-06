@@ -8,7 +8,7 @@ Närvarande i grupp 4:
 - Siavash Samavat
 - Tim Bieler Eriksson
 
-Gruppen har under sprint 2 :
+Gruppen har under sprint 2:
 - Repot har forkats om korrekt från Nibbes branch.
 - TheShopUnitTest som innehöll systemtester har bytt namn.
 - Det skapades en ny fil för enhetstester som heter ProductTest.
@@ -19,7 +19,7 @@ Gruppen har under sprint 2 :
 - Dokumenterat och sammanfattat sprint 2.
 
 
-Vad gruppen ska göra under sprint 3 :
+Vad gruppen ska göra under sprint 3:
 - Lägg till kommentarer som visar vem som har skrivit vilken kod.
 - Skriv enhetstester endast för ProductTest.
 - Fortsätt arbeta med tickets från backloggen.
@@ -28,8 +28,11 @@ Vad gruppen ska göra under sprint 3 :
 - Granska pull requests av någon annan än den som har skrivit koden innan de mergas.
 
 
-
-Vad scrum master ska göra under sprint 3 :
-
+Vad scrum master ska göra under sprint 3:
+- Hålla dagliga stand-ups.
+- Rapportera bugg.
+- Uppdatera README.md-filen.
+- Granska andras pull requests.
+- Skapa enhetstest och funktionstest.
 - Dokumentera och sammanfatta sprint 3.
 - Lämna över till nästa scrum master.
