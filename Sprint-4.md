@@ -5,7 +5,6 @@ Närvarande i grupp 4:
 * Beata Tar (veckans nya scrum master)
 * Elin Vikström 
 * Nafisa Shams (veckans förra scrum master)
-* Siavash Samavat (veckans nya scrum master)
 * Tim Bieler Eriksson
 
 Under sprint 3:
@@ -21,8 +20,19 @@ Under sprint 3:
 * Sprinten har dokumenterats och sammanfattats.
 
 Vad gruppen ska göra under sprint 4:
-* Förbereda sig för redovisning.
+* Fortsätta arbeta med tickets från backloggen.
+* Skapa fler enhets- och funktionstester vid behov.
+* Säkerställa att alla pull requests är granskade av annan person innan merge.
+* Fortsätta med dagliga stand-ups.
+* Införa kodstopp inför presentationen.
+* Förbereda och fokusera på den kommande presentationen.
+* Skapa en PowerPoint-presentation.
+* Hålla möte för att bestämma vem som presenterar vilken del.
+* Städa och snygga till koden inför redovisningen.
+* Kontrollera att det tydligt framgår i koden vem som skrivit respektive del.
 
 
 Vad scrum master ska göra under sprint 4:
 * Dokumentera och sammanfatta sprint 4
+* Säkerställa att kodstopp hålls inför redovisningen.
+* Följa upp att förberedelser inför presentationen fortlöper enligt plan
