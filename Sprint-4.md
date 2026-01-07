@@ -33,9 +33,10 @@ Vad gruppen ska göra under sprint 4:
 
 
 Vad scrum master ska göra under sprint 4:
-* Dokumentera och sammanfatta sprint 4
+* Dagliga stand-ups
 * Säkerställa att kodstopp hålls inför redovisningen.
 * Följa upp att förberedelser inför presentationen fortlöper enligt plan
 * Prioritera backloggen
 * Skapa enhets och funktionstester
-* 
+* Granska andras pull requests
+* Dokumentera och sammanfatta sprint 4
