@@ -25,5 +25,4 @@ Vad gruppen ska göra under sprint 4:
 
 
 Vad scrum master ska göra under sprint 4:
-* Dokumentera och sammanfatta sprint 4.
-* 
+* Dokumentera och sammanfatta sprint 4
