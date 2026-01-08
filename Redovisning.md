@@ -13,15 +13,15 @@ Lämpligt innehåll för presentationen:
 
 - Introduktion, uppgiftens syfte, presentation av teammedlemmar
 
-- Beskrivning av det agila arbetet. Vilka metoder och arbetssätt har ni haft?
+- Beskrivning av det agila arbetet. Vilka metoder och arbetssätt har ni haft? (Elin)
 
 - Redovisning av översiktsplanering och sprintplanering samt verktyg för det
 
-- Beskrivning av de olika testtyperna som använts
+- Beskrivning av de olika testtyperna som använts (Beata?)
 
 - Genomgång av viktiga testfall och demonstration av dessa
 
-- Presentation och genomgång av det integrerade arbetsflödet (CI/CD)
+- Presentation och genomgång av det integrerade arbetsflödet (CI/CD) (Tim)
 
 - Reflektioner (det agila arbetet, styrkor och svagheter med skapade tester, upptäckta brister i de testade applikationerna och rekommendationer för de applikationer som testats).
 
