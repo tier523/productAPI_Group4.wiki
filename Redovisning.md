@@ -11,7 +11,7 @@ Det är viktigt att alla i teamet deltar i redovisningen och bidrar i lika omfat
 
 Lämpligt innehåll för presentationen:
 
-- Introduktion, uppgiftens syfte, presentation av teammedlemmar
+- Introduktion, uppgiftens syfte, presentation av teammedlemmar (Elin)
 
 - Beskrivning av det agila arbetet. Vilka metoder och arbetssätt har ni haft? (Elin)
 
